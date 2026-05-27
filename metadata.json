@@ -1,0 +1,6 @@
+{
+  "name": "Angular Reactive Forms Demo",
+  "description": "A high-quality Angular application demonstrating advanced Reactive Forms, strict typing, complex validations, and dynamic form arrays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
